@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Product Listing Page</h1>
+
+    <!-- Filters & Sorting -->
+    <div class="controls">
+        <div class="filter">
+            <label>Category:</label>
+            <select id="categoryFilter">
+                <option value="all">All</option>
+                <option value="electronics">Electronics</option>
+                <option value="clothing">Clothing</option>
+                <option value="home">Home</option>
+            </select>
+        </div>
+
+        <div class="filter">
+            <label>Max Price:</label>
+            <input type="number" id="priceFilter" placeholder="Enter max price">
+        </div>
+
+        <div class="filter">
+            <label>Sort by Rating:</label>
+            <select id="sortRating">
+                <option value="default">Default</option>
+                <option value="high">High → Low</option>
+                <option value="low">Low → High</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Product List -->
+    <div class="product-grid" id="productGrid"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
